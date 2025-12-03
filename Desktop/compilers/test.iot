@@ -1,0 +1,18 @@
+// Sistema de automatización inteligente para el hogar
+
+// Control de temperatura
+WHEN temperature > 25 THEN turn_on(air_conditioner)
+WHEN temperature < 18 THEN turn_on(heater)
+
+// Control de humedad
+IF humidity < 30 THEN activate(humidifier) FOR 10 minutes
+
+// Sistema de iluminación
+WHEN light_level < 200 THEN turn_on(lights)
+WHEN light_level > 500 THEN turn_off(lights)
+
+// Reglas combinadas con AND
+WHEN temperature > 28 AND humidity > 60 THEN turn_on(fan)
+
+// Ejemplo con OR
+WHEN temperature > 30 OR humidity > 70 THEN turn_on(air_conditioner)
