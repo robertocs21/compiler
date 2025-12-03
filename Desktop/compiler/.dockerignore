@@ -1,0 +1,27 @@
+# Archivos compilados y objetos
+*.o
+iot_compiler
+lexer.cpp
+parser.tab.cpp
+parser.tab.h
+parser.tab.hpp
+*.output
+
+# Archivos de Git
+.git
+.gitignore
+
+# Archivos de Docker
+Dockerfile
+.dockerignore
+
+# Archivos del sistema
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Archivos de IDE
+.vscode
+.idea
+*.sublime-*
